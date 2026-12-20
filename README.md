@@ -6,7 +6,7 @@ measures network structure and tests static stop-removal strategies.
 It also simulates suspending Metro Route 255 while keeping links served by
 another route in the same feed.
 
-**Live report:** https://sirisuw.github.io/seattle-transit-resilience/
+[Open the live report](https://sirisuw.github.io/seattle-transit-resilience/)
 
 ## Current findings
 
@@ -33,12 +33,6 @@ corridor, show or hide direct links, and display a stop's ID, degree, and
 betweenness when clicked. The orange count marker opens the SR 520 view, and the stop picker shows details
 for each of the five highest scores. The map uses
 MapLibre GL JS and OpenStreetMap tiles, so it needs an internet connection.
-
-The reference project collects live vehicle positions, trip updates, and alerts
-with Redpanda, Flink, and PostGIS. This report analyzes stop connectivity from
-one scheduled GTFS feed. It uses MapLibre for the stop map and leaves out the
-streaming stack because this analysis does not use live data. A future live
-service view should be a separate section with a visible snapshot time.
 
 The figures show the distribution of direct connections, the sizes of connected
 components, and the share of sampled stop pairs linked by a path. Path length
@@ -78,6 +72,9 @@ This reads the included `nodes.csv`, `edges.csv`, `route_edges.csv`, and `feed_m
 recreates `index.html`. The report fixes the random seed, runs 100 random
 removal trials, and samples 300 stop pairs.
 
+The **Render transit report** workflow renders the report from those CSVs
+and runs the assertions in the R Markdown. GitHub Pages serves the committed HTML.
+
 ### Optional: rebuild the CSVs from GTFS
 
 To recreate the inputs, use the original King County Metro GTFS ZIP, version
@@ -96,3 +93,5 @@ produce different numbers and fail those checks.
 
 King County Metro GTFS feed, version FAL26-161.6. Transit scheduling,
 geographic, and real-time data provided by permission of King County.
+The [Metro GTFS directory](https://metro.kingcounty.gov/gtfs/) publishes the current
+feed. The included CSVs preserve the snapshot used for this analysis.
