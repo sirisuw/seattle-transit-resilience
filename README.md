@@ -1,6 +1,6 @@
 # How Resilient Is Seattle's Transit Network?
 
-I built a stop-to-stop network in R from King County Metro’s GTFS schedule data. I tested how connectivity changes when stops are removed or Metro Route 255 is suspended in the model.
+An R network analysis of King County Metro’s GTFS schedule data. The report models stop-to-stop connections and tests how stop removals and a simulated Route 255 suspension change connectivity.
 
 [Explore the stop map](https://sirisuw.github.io/seattle-transit-resilience/#viewed-as-a-map) · [See the Route 255 simulation](https://sirisuw.github.io/seattle-transit-resilience/#route-255-closure) · [Read the R Markdown source](index.Rmd)
 
