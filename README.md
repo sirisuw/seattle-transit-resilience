@@ -1,12 +1,10 @@
 # How Resilient Is Seattle's Transit Network?
 
-A reproducible network analysis of King County Metro's GTFS schedule feed. Stops
-are vertices; a tie joins two stops served consecutively on a trip. The report
-measures network structure and tests static stop-removal strategies.
-It also simulates suspending Metro Route 255 while keeping links served by
-another route in the same feed.
+I built a stop-to-stop network in R from King County Metro’s GTFS schedule data. I tested how connectivity changes when stops are removed or Metro Route 255 is suspended in the model.
 
-[Open the live report](https://sirisuw.github.io/seattle-transit-resilience/)
+[Explore the stop map](https://sirisuw.github.io/seattle-transit-resilience/#viewed-as-a-map) · [See the Route 255 simulation](https://sirisuw.github.io/seattle-transit-resilience/#route-255-closure) · [Read the R Markdown source](index.Rmd)
+
+<a href="https://sirisuw.github.io/seattle-transit-resilience/#viewed-as-a-map"><img src="images/network-preview.png" width="560" alt="Map of the Seattle transit network with the highest-betweenness stops highlighted near SR 520."></a>
 
 ## Current findings
 
